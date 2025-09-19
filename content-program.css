@@ -1,0 +1,68 @@
+body { font-family: "Caveat", cursive;box-sizing: border-box;margin-left: auto;margin-right: auto;max-width: 1280px;padding:0 15px;width: auto;overflow-x: hidden;}
+.content-program{display: flex;max-width: 980px;margin: 5% auto 0;}
+.content-program .content-program-img-box img {width: 280px;}
+.content-program .content-program-content {text-align: center;padding: 56px 0 0 5%;}
+.content-program .content-program-content h1 {font-size: 30px;font-weight: 500;margin-bottom: 37px;padding: 3px 0 0 26px;}
+.content-program .content-program-content h1 span {color: #CE4115;font-weight: bold;}
+.content-program .content-program-content .sub-cont {font-size: 22px;padding: 18px 0 0 31px;margin: 0;line-height: 37px;width: 579px;color: #000000;font-weight: 100;}
+.content-program .content-program-content img {width: 212px;margin-top: 13px;}
+.content-game {max-width: 980px;margin: 7.25% auto 4%;}
+.content-grid-container {display: grid;grid-template-columns: repeat(3, 1fr); grid-gap: 30px 41px; max-width: 980px;margin: 40px auto; }
+.grid-item h3{font-size: 22px;color: #000000;font-weight: bold; margin: 10px 0 0;}
+.grid-item p{font-size: 20px;color: #232323;line-height: 23px; font-weight: 100;}
+.content-grid-container .grid-item img {max-width: 100%; height: auto; margin-bottom: 12px; margin-top:5px;}
+.content-game h2{color: #000000; font-size: 35px;font-weight: bolder;text-align: center;margin: 0 auto 5% ;}
+.earn-content {max-width: 980px; margin: 0 auto 7.5%; text-align: center;}
+.earn-content h2 {font-size: 30px; margin-bottom: 50px;}
+.earn-content .first-paragraph {margin: 62px auto 17px;}
+.earn-content p {font-size: 22px;max-width: 800px;text-align: center;color: #232323;margin: 0 auto;line-height: 40px;}
+.earn-content span{color: #CE4115;font-weight: bold;}
+.content-payment-cycle-program{max-width: 980px;margin: 0 auto 16%; text-align: center;}
+.content-payment-cycle-program h2 {font-size: 30px;margin-bottom: 18px;}
+.content-payment-cycle-program p {font-size: 24px;max-width: 800px;text-align: center;color: #232323;margin: 0 auto;line-height: 36px;}
+.content-payment-cycle-program span{color: #CE4115;font-weight: bold;}
+.image-one {width: 58px;margin: -14px 0 0;}
+.image-two {width: 97px;}
+.image-three {width: 74px;margin: -8px 0 0;}
+.image-four{width: 74px;}
+.grid-item-one-heading {margin: 12px 0 0;}
+.grid-item-five-heading {margin: 4px 0 0;}
+@media(max-width:1199px){
+.content-program {padding: 0 33px 0 71px;margin: 8% 0 0;}
+.content-game {padding: 0 33px 0 71px;margin: 8% 0 0;}
+.content-program .content-program-content .sub-cont{width: 100%;padding: 18px 0 0 6px;}
+}
+@media(max-width:992px){.content-program { padding:0;flex-direction: column;align-items: center;}
+.content-program .content-program-content{ padding: 0 43px 0 38px; margin:0 auto;}
+.content-program .content-program-content .sub-cont{padding: 0;}
+.content-program .content-program-content h1{ padding:0;}
+.content-grid-container {grid-template-columns: repeat(2, 1fr);}
+.content-game {margin: 0 auto; padding: 8% 4% 0 5%;}
+}
+@media(max-width:768px){
+.content-grid-container {grid-template-columns: repeat(1, 1fr);}
+.content-payment-cycle-program {margin: 0 auto 50%;}.grid-item {text-align: center;}
+.content-program .content-program-content {padding: 56px 11px 0 10px; margin: 0 auto;}
+.content-program .content-program-content .sub-cont{width: 100%;}
+.content-program{margin: 12% auto;} 
+.earn-content p{padding: 0 15px 0 25px;}
+.content-payment-cycle-program p{padding: 0 15px 0 25px;}
+.content-game { padding:10% 4% 0 5%;}
+}
+@media(max-width:576px){.earn-content p{padding: 0 30px 0 25px;}
+.earn-content .first-paragraph {padding:32px 30px 8px 25px;margin: 0 auto;} 
+.earn-content h2{margin-bottom: 0;}
+.content-payment-cycle-program p{padding: 0 30px 0 25px}
+.content-payment-cycle-program {margin: 0 auto 50%;}
+}
+@media(max-width:480px){
+.earn-content p {margin: 0;padding:0;}
+.content-payment-cycle-program p{margin: 0;padding:0; }
+.content-payment-cycle-program {padding: 0; margin:12% auto;}
+.earn-content h2{margin: 0 0 30px 0;font-size: 29px;}
+.content-payment-cycle-program h2{font-size: 29px;margin-bottom: 23px;}
+.earn-content{padding: 0; margin: 0 auto;}
+.earn-content .first-paragraph {margin: 0;padding: 0;} 
+.content-program .content-program-content {padding: 0;}
+.content-game {padding: 0;}
+}
